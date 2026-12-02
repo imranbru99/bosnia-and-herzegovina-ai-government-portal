@@ -1,0 +1,846 @@
+{
+  "name": "Bosnia and Herzegovina",
+  "slug": "bosnia-and-herzegovina",
+  "iso2": "BA",
+  "accent": "#002395",
+  "capital": "Sarajevo",
+  "officialName": "Bosnia and Herzegovina",
+  "tagline": "Sarajevo files of the Krišto council, beside the entity health and education ministries",
+  "population": "~3.2 million (2025 estimate)",
+  "departmentsOnline": 13,
+  "languages": [
+    "Bosnian",
+    "Croatian",
+    "Serbian"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "The state has no health or education ministry; those sit in the entities",
+    "An acting High Representative remains part of the constitutional picture",
+    "The Federation, Republika Srpska, and Brčko are the map"
+  ],
+  "priorityServices": [
+    "federal-ministry-of-health",
+    "federal-ministry-of-education-and-science",
+    "ministry-of-health-and-social-welfare-of-republika-srpska",
+    "ministry-of-education-and-culture-of-republika-srpska",
+    "ministry-of-foreign-trade-and-economic-relations",
+    "ministry-of-defence"
+  ],
+  "nationalFocus": "Krišto's state council in Sarajevo, with entity health and education desks and the identity card.",
+  "geo": {
+    "levels": [
+      "Entity",
+      "Canton or region",
+      "Municipality"
+    ],
+    "regions": [
+      {
+        "name": "Federation of Bosnia and Herzegovina",
+        "districts": [
+          {
+            "name": "Sarajevo Canton",
+            "areas": [
+              "Sarajevo Canton",
+              "Tuzla Canton"
+            ]
+          },
+          {
+            "name": "Tuzla Canton",
+            "areas": [
+              "Tuzla Canton",
+              "Sarajevo Canton"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Republika Srpska",
+        "districts": [
+          {
+            "name": "Banja Luka region",
+            "areas": [
+              "Banja Luka region",
+              "Bijeljina region"
+            ]
+          },
+          {
+            "name": "Bijeljina region",
+            "areas": [
+              "Bijeljina region",
+              "Banja Luka region"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Brčko District",
+        "districts": [
+          {
+            "name": "Brčko",
+            "areas": [
+              "Brčko",
+              "Gornji Rahić"
+            ]
+          },
+          {
+            "name": "Gornji Rahić",
+            "areas": [
+              "Gornji Rahić",
+              "Brčko"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Herzegovina-Neretva",
+        "districts": [
+          {
+            "name": "Mostar",
+            "areas": [
+              "Mostar",
+              "Čapljina"
+            ]
+          },
+          {
+            "name": "Čapljina",
+            "areas": [
+              "Čapljina",
+              "Mostar"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Zenica-Doboj",
+        "districts": [
+          {
+            "name": "Zenica",
+            "areas": [
+              "Zenica",
+              "Doboj"
+            ]
+          },
+          {
+            "name": "Doboj",
+            "areas": [
+              "Doboj",
+              "Zenica"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Una-Sana",
+        "districts": [
+          {
+            "name": "Bihać",
+            "areas": [
+              "Bihać",
+              "Cazin"
+            ]
+          },
+          {
+            "name": "Cazin",
+            "areas": [
+              "Cazin",
+              "Bihać"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Central Bosnia Canton",
+        "districts": [
+          {
+            "name": "Travnik",
+            "areas": [
+              "Travnik",
+              "Novi Travnik"
+            ]
+          },
+          {
+            "name": "Novi Travnik",
+            "areas": [
+              "Novi Travnik",
+              "Travnik"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Posavina Canton",
+        "districts": [
+          {
+            "name": "Orašje",
+            "areas": [
+              "Orašje",
+              "Odžak"
+            ]
+          },
+          {
+            "name": "Odžak",
+            "areas": [
+              "Odžak",
+              "Orašje"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Federal republic under the Dayton constitution. A three-member presidency is the collective head of state. The chair of the Council of Ministers leads the state executive. An international High Representative can impose decisions.",
+  "executive": "Verified 2 December 2026: acting High Representative Louis Crishock. Presidency: Željka Cvijanović (Serb member and chairwoman), Denis Bećirović (Bosniak member), Darijana Filipović (Croat member). Chairwoman of the Council of Ministers: Borjana Krišto, in office since 25 January 2023. State level has no health or education ministry.",
+  "repoDescription": "Bosnia and Herzegovina portal for Borjana Krišto's Sarajevo council: entity health and education desks, and the lična karta. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Bosnia_and_Herzegovina",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "federal-ministry-of-health",
+      "name": "Federal Ministry of Health",
+      "description": "Health is an entity power. In the Federation the desk is the Federal Ministry of Health, not a state ministry in Sarajevo.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Federal health card",
+          "description": "Federal health card is filed with Federal Ministry of Health. Health is an entity power. In the Federation the desk is the Federal Ministry of Health, not a state ministry in Sarajevo."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Hospital referral is filed with Federal Ministry of Health. Health is an entity power. In the Federation the desk is the Federal Ministry of Health, not a state ministry in Sarajevo."
+        },
+        {
+          "name": "Vaccination certificate",
+          "description": "Vaccination certificate is filed with Federal Ministry of Health. Health is an entity power. In the Federation the desk is the Federal Ministry of Health, not a state ministry in Sarajevo."
+        }
+      ],
+      "commonIssues": [
+        "The lična karta / osobna iskaznica spelling does not match the Federal health card file, so Federal Ministry of Health sends the applicant back.",
+        "Hospital referral slots in Sarajevo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vaccination certificate was issued without the stamp Federal Ministry of Health requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lična karta / osobna iskaznica. Federal Ministry of Health will not open a Federal health card file from a phone photo alone.",
+        "Keep the stamped receipt for Hospital referral with the lična karta / osobna iskaznica until Federal Ministry of Health marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Federal health card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Federal health card",
+              "body": "Health is an entity power. In the Federation the desk is the Federal Ministry of Health, not a state ministry in Sarajevo. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lična karta / osobna iskaznica to the form",
+              "body": "The name and number on the lična karta / osobna iskaznica must match the Federal health card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Federal health card receipt before you leave Sarajevo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "federal-ministry-of-education-and-science",
+      "name": "Federal Ministry of Education and Science",
+      "description": "Schools in the Federation are the Federal Ministry of Education and Science and the cantonal ministries. There is no state education minister.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Cantonal school enrolment",
+          "description": "Cantonal school enrolment is filed with Federal Ministry of Education and Science. Schools in the Federation are the Federal Ministry of Education and Science and the cantonal ministries. There is no state education minister."
+        },
+        {
+          "name": "Diploma nostrification",
+          "description": "Diploma nostrification is filed with Federal Ministry of Education and Science. Schools in the Federation are the Federal Ministry of Education and Science and the cantonal ministries. There is no state education minister."
+        },
+        {
+          "name": "Teacher appointment",
+          "description": "Teacher appointment is filed with Federal Ministry of Education and Science. Schools in the Federation are the Federal Ministry of Education and Science and the cantonal ministries. There is no state education minister."
+        }
+      ],
+      "commonIssues": [
+        "The lična karta / osobna iskaznica spelling does not match the Cantonal school enrolment file, so Federal Ministry of Education and Science sends the applicant back.",
+        "Diploma nostrification slots in Sarajevo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Teacher appointment was issued without the stamp Federal Ministry of Education and Science requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lična karta / osobna iskaznica. Federal Ministry of Education and Science will not open a Cantonal school enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for Diploma nostrification with the lična karta / osobna iskaznica until Federal Ministry of Education and Science marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cantonal school enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Cantonal school enrolment",
+              "body": "Schools in the Federation are the Federal Ministry of Education and Science and the cantonal ministries. There is no state education minister. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lična karta / osobna iskaznica to the form",
+              "body": "The name and number on the lična karta / osobna iskaznica must match the Cantonal school enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Cantonal school enrolment receipt before you leave Sarajevo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-health-and-social-welfare-of-republika-srpska",
+      "name": "Ministry of Health and Social Welfare of Republika Srpska",
+      "description": "Republika Srpska runs its own health and social welfare ministry. A Banja Luka file does not open at the Federation desk.",
+      "icon": "Stethoscope",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "RS health card",
+          "description": "RS health card is filed with Ministry of Health and Social Welfare of Republika Srpska. Republika Srpska runs its own health and social welfare ministry. A Banja Luka file does not open at the Federation desk."
+        },
+        {
+          "name": "Social welfare file",
+          "description": "Social welfare file is filed with Ministry of Health and Social Welfare of Republika Srpska. Republika Srpska runs its own health and social welfare ministry. A Banja Luka file does not open at the Federation desk."
+        },
+        {
+          "name": "Hospital referral in Banja Luka",
+          "description": "Hospital referral in Banja Luka is filed with Ministry of Health and Social Welfare of Republika Srpska. Republika Srpska runs its own health and social welfare ministry. A Banja Luka file does not open at the Federation desk."
+        }
+      ],
+      "commonIssues": [
+        "The lična karta / osobna iskaznica spelling does not match the RS health card file, so Ministry of Health and Social Welfare of Republika Srpska sends the applicant back.",
+        "Social welfare file slots in Sarajevo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Hospital referral in Banja Luka was issued without the stamp Ministry of Health and Social Welfare of Republika Srpska requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lična karta / osobna iskaznica. Ministry of Health and Social Welfare of Republika Srpska will not open a RS health card file from a phone photo alone.",
+        "Keep the stamped receipt for Social welfare file with the lična karta / osobna iskaznica until Ministry of Health and Social Welfare of Republika Srpska marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File RS health card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for RS health card",
+              "body": "Republika Srpska runs its own health and social welfare ministry. A Banja Luka file does not open at the Federation desk. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lična karta / osobna iskaznica to the form",
+              "body": "The name and number on the lična karta / osobna iskaznica must match the RS health card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the RS health card receipt before you leave Sarajevo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-education-and-culture-of-republika-srpska",
+      "name": "Ministry of Education and Culture of Republika Srpska",
+      "description": "Republika Srpska combines education and culture. This is listed beside the Federation desk because the entity, not the state, runs schools.",
+      "icon": "BookOpen",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "RS school enrolment",
+          "description": "RS school enrolment is filed with Ministry of Education and Culture of Republika Srpska. Republika Srpska combines education and culture. This is listed beside the Federation desk because the entity, not the state, runs schools."
+        },
+        {
+          "name": "Culture permit",
+          "description": "Culture permit is filed with Ministry of Education and Culture of Republika Srpska. Republika Srpska combines education and culture. This is listed beside the Federation desk because the entity, not the state, runs schools."
+        },
+        {
+          "name": "Diploma in Banja Luka",
+          "description": "Diploma in Banja Luka is filed with Ministry of Education and Culture of Republika Srpska. Republika Srpska combines education and culture. This is listed beside the Federation desk because the entity, not the state, runs schools."
+        }
+      ],
+      "commonIssues": [
+        "The lična karta / osobna iskaznica spelling does not match the RS school enrolment file, so Ministry of Education and Culture of Republika Srpska sends the applicant back.",
+        "Culture permit slots in Sarajevo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Diploma in Banja Luka was issued without the stamp Ministry of Education and Culture of Republika Srpska requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lična karta / osobna iskaznica. Ministry of Education and Culture of Republika Srpska will not open a RS school enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for Culture permit with the lična karta / osobna iskaznica until Ministry of Education and Culture of Republika Srpska marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File RS school enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for RS school enrolment",
+              "body": "Republika Srpska combines education and culture. This is listed beside the Federation desk because the entity, not the state, runs schools. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lična karta / osobna iskaznica to the form",
+              "body": "The name and number on the lična karta / osobna iskaznica must match the RS school enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the RS school enrolment receipt before you leave Sarajevo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-foreign-trade-and-economic-relations",
+      "name": "Ministry of Foreign Trade and Economic Relations",
+      "description": "Staša Košarac is minister of foreign trade and economic relations and a vice-chair of the Council of Ministers.",
+      "icon": "Briefcase",
+      "accent": "#9A3412",
+      "services": [
+        {
+          "name": "Foreign-trade certificate",
+          "description": "Foreign-trade certificate is filed with Ministry of Foreign Trade and Economic Relations. Staša Košarac is minister of foreign trade and economic relations and a vice-chair of the Council of Ministers."
+        },
+        {
+          "name": "Veterinary border note",
+          "description": "Veterinary border note is filed with Ministry of Foreign Trade and Economic Relations. Staša Košarac is minister of foreign trade and economic relations and a vice-chair of the Council of Ministers."
+        },
+        {
+          "name": "Economic relations query",
+          "description": "Economic relations query is filed with Ministry of Foreign Trade and Economic Relations. Staša Košarac is minister of foreign trade and economic relations and a vice-chair of the Council of Ministers."
+        }
+      ],
+      "commonIssues": [
+        "The lična karta / osobna iskaznica spelling does not match the Foreign-trade certificate file, so Ministry of Foreign Trade and Economic Relations sends the applicant back.",
+        "Veterinary border note slots in Sarajevo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Economic relations query was issued without the stamp Ministry of Foreign Trade and Economic Relations requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lična karta / osobna iskaznica. Ministry of Foreign Trade and Economic Relations will not open a Foreign-trade certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Veterinary border note with the lična karta / osobna iskaznica until Ministry of Foreign Trade and Economic Relations marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Foreign-trade certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Foreign-trade certificate",
+              "body": "Staša Košarac is minister of foreign trade and economic relations and a vice-chair of the Council of Ministers. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lična karta / osobna iskaznica to the form",
+              "body": "The name and number on the lična karta / osobna iskaznica must match the Foreign-trade certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Foreign-trade certificate receipt before you leave Sarajevo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-defence",
+      "name": "Ministry of Defence",
+      "description": "Zukan Helez is minister of defence and a vice-chair. The armed forces are a state institution.",
+      "icon": "Shield",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Military service note",
+          "description": "Military service note is filed with Ministry of Defence. Zukan Helez is minister of defence and a vice-chair. The armed forces are a state institution."
+        },
+        {
+          "name": "Defence clearance",
+          "description": "Defence clearance is filed with Ministry of Defence. Zukan Helez is minister of defence and a vice-chair. The armed forces are a state institution."
+        },
+        {
+          "name": "Veteran file at state level",
+          "description": "Veteran file at state level is filed with Ministry of Defence. Zukan Helez is minister of defence and a vice-chair. The armed forces are a state institution."
+        }
+      ],
+      "commonIssues": [
+        "The lična karta / osobna iskaznica spelling does not match the Military service note file, so Ministry of Defence sends the applicant back.",
+        "Defence clearance slots in Sarajevo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Veteran file at state level was issued without the stamp Ministry of Defence requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lična karta / osobna iskaznica. Ministry of Defence will not open a Military service note file from a phone photo alone.",
+        "Keep the stamped receipt for Defence clearance with the lična karta / osobna iskaznica until Ministry of Defence marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Military service note",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Military service note",
+              "body": "Zukan Helez is minister of defence and a vice-chair. The armed forces are a state institution. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lična karta / osobna iskaznica to the form",
+              "body": "The name and number on the lična karta / osobna iskaznica must match the Military service note form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Military service note receipt before you leave Sarajevo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-foreign-affairs",
+      "name": "Ministry of Foreign Affairs",
+      "description": "Elmedin Konaković is minister of foreign affairs. Passports are a state document.",
+      "icon": "Globe",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Passport application",
+          "description": "Passport application is filed with Ministry of Foreign Affairs. Elmedin Konaković is minister of foreign affairs. Passports are a state document."
+        },
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is filed with Ministry of Foreign Affairs. Elmedin Konaković is minister of foreign affairs. Passports are a state document."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is filed with Ministry of Foreign Affairs. Elmedin Konaković is minister of foreign affairs. Passports are a state document."
+        }
+      ],
+      "commonIssues": [
+        "The lična karta / osobna iskaznica spelling does not match the Passport application file, so Ministry of Foreign Affairs sends the applicant back.",
+        "Consular registration slots in Sarajevo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Document legalisation was issued without the stamp Ministry of Foreign Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lična karta / osobna iskaznica. Ministry of Foreign Affairs will not open a Passport application file from a phone photo alone.",
+        "Keep the stamped receipt for Consular registration with the lična karta / osobna iskaznica until Ministry of Foreign Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Passport application",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Passport application",
+              "body": "Elmedin Konaković is minister of foreign affairs. Passports are a state document. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lična karta / osobna iskaznica to the form",
+              "body": "The name and number on the lična karta / osobna iskaznica must match the Passport application form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Passport application receipt before you leave Sarajevo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-finance-and-treasury",
+      "name": "Ministry of Finance and Treasury",
+      "description": "Srđan Amidžić has held finance and treasury since 22 August 2023. Indirect tax is the Indirect Taxation Authority.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "ITA customs declaration",
+          "description": "ITA customs declaration is filed with Ministry of Finance and Treasury. Srđan Amidžić has held finance and treasury since 22 August 2023. Indirect tax is the Indirect Taxation Authority."
+        },
+        {
+          "name": "Treasury payment",
+          "description": "Treasury payment is filed with Ministry of Finance and Treasury. Srđan Amidžić has held finance and treasury since 22 August 2023. Indirect tax is the Indirect Taxation Authority."
+        },
+        {
+          "name": "State budget extract",
+          "description": "State budget extract is filed with Ministry of Finance and Treasury. Srđan Amidžić has held finance and treasury since 22 August 2023. Indirect tax is the Indirect Taxation Authority."
+        }
+      ],
+      "commonIssues": [
+        "The lična karta / osobna iskaznica spelling does not match the ITA customs declaration file, so Ministry of Finance and Treasury sends the applicant back.",
+        "Treasury payment slots in Sarajevo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for State budget extract was issued without the stamp Ministry of Finance and Treasury requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lična karta / osobna iskaznica. Ministry of Finance and Treasury will not open a ITA customs declaration file from a phone photo alone.",
+        "Keep the stamped receipt for Treasury payment with the lična karta / osobna iskaznica until Ministry of Finance and Treasury marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File ITA customs declaration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for ITA customs declaration",
+              "body": "Srđan Amidžić has held finance and treasury since 22 August 2023. Indirect tax is the Indirect Taxation Authority. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lična karta / osobna iskaznica to the form",
+              "body": "The name and number on the lična karta / osobna iskaznica must match the ITA customs declaration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the ITA customs declaration receipt before you leave Sarajevo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-security",
+      "name": "Ministry of Security",
+      "description": "Ivica Bošnjak has been acting minister of security since 23 January 2025. SIPA and the border police sit in this orbit.",
+      "icon": "Shield",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "ID card record query",
+          "description": "ID card record query is filed with Ministry of Security. Ivica Bošnjak has been acting minister of security since 23 January 2025. SIPA and the border police sit in this orbit."
+        },
+        {
+          "name": "Border police note",
+          "description": "Border police note is filed with Ministry of Security. Ivica Bošnjak has been acting minister of security since 23 January 2025. SIPA and the border police sit in this orbit."
+        },
+        {
+          "name": "Security clearance",
+          "description": "Security clearance is filed with Ministry of Security. Ivica Bošnjak has been acting minister of security since 23 January 2025. SIPA and the border police sit in this orbit."
+        }
+      ],
+      "commonIssues": [
+        "The lična karta / osobna iskaznica spelling does not match the ID card record query file, so Ministry of Security sends the applicant back.",
+        "Border police note slots in Sarajevo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Security clearance was issued without the stamp Ministry of Security requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lična karta / osobna iskaznica. Ministry of Security will not open a ID card record query file from a phone photo alone.",
+        "Keep the stamped receipt for Border police note with the lična karta / osobna iskaznica until Ministry of Security marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File ID card record query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for ID card record query",
+              "body": "Ivica Bošnjak has been acting minister of security since 23 January 2025. SIPA and the border police sit in this orbit. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lična karta / osobna iskaznica to the form",
+              "body": "The name and number on the lična karta / osobna iskaznica must match the ID card record query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the ID card record query receipt before you leave Sarajevo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-justice",
+      "name": "Ministry of Justice",
+      "description": "Davor Bunoza is minister of justice at state level. Entity courts still do most ordinary cases.",
+      "icon": "Scale",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "State judicial extract",
+          "description": "State judicial extract is filed with Ministry of Justice. Davor Bunoza is minister of justice at state level. Entity courts still do most ordinary cases."
+        },
+        {
+          "name": "International legal aid",
+          "description": "International legal aid is filed with Ministry of Justice. Davor Bunoza is minister of justice at state level. Entity courts still do most ordinary cases."
+        },
+        {
+          "name": "Criminal record pointer",
+          "description": "Criminal record pointer is filed with Ministry of Justice. Davor Bunoza is minister of justice at state level. Entity courts still do most ordinary cases."
+        }
+      ],
+      "commonIssues": [
+        "The lična karta / osobna iskaznica spelling does not match the State judicial extract file, so Ministry of Justice sends the applicant back.",
+        "International legal aid slots in Sarajevo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Criminal record pointer was issued without the stamp Ministry of Justice requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lična karta / osobna iskaznica. Ministry of Justice will not open a State judicial extract file from a phone photo alone.",
+        "Keep the stamped receipt for International legal aid with the lična karta / osobna iskaznica until Ministry of Justice marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File State judicial extract",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for State judicial extract",
+              "body": "Davor Bunoza is minister of justice at state level. Entity courts still do most ordinary cases. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lična karta / osobna iskaznica to the form",
+              "body": "The name and number on the lična karta / osobna iskaznica must match the State judicial extract form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the State judicial extract receipt before you leave Sarajevo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-civil-affairs",
+      "name": "Ministry of Civil Affairs",
+      "description": "Dubravka Bošnjak holds civil affairs, the state desk that touches identity documents and coordination with the entities.",
+      "icon": "Users",
+      "accent": "#0F172A",
+      "services": [
+        {
+          "name": "Lična karta guidance",
+          "description": "Lična karta guidance is filed with Ministry of Civil Affairs. Dubravka Bošnjak holds civil affairs, the state desk that touches identity documents and coordination with the entities."
+        },
+        {
+          "name": "Citizenship certificate",
+          "description": "Citizenship certificate is filed with Ministry of Civil Affairs. Dubravka Bošnjak holds civil affairs, the state desk that touches identity documents and coordination with the entities."
+        },
+        {
+          "name": "Civil affairs extract",
+          "description": "Civil affairs extract is filed with Ministry of Civil Affairs. Dubravka Bošnjak holds civil affairs, the state desk that touches identity documents and coordination with the entities."
+        }
+      ],
+      "commonIssues": [
+        "The lična karta / osobna iskaznica spelling does not match the Lična karta guidance file, so Ministry of Civil Affairs sends the applicant back.",
+        "Citizenship certificate slots in Sarajevo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Civil affairs extract was issued without the stamp Ministry of Civil Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lična karta / osobna iskaznica. Ministry of Civil Affairs will not open a Lična karta guidance file from a phone photo alone.",
+        "Keep the stamped receipt for Citizenship certificate with the lična karta / osobna iskaznica until Ministry of Civil Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Lična karta guidance",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Lična karta guidance",
+              "body": "Dubravka Bošnjak holds civil affairs, the state desk that touches identity documents and coordination with the entities. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lična karta / osobna iskaznica to the form",
+              "body": "The name and number on the lična karta / osobna iskaznica must match the Lična karta guidance form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Lična karta guidance receipt before you leave Sarajevo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-communications-and-transport",
+      "name": "Ministry of Communications and Transport",
+      "description": "Edin Forto holds communications and transport at state level. Residents open the file in Sarajevo and must show the lična karta / osobna iskaznica.",
+      "icon": "Train",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Transport permit",
+          "description": "Transport permit is filed with Ministry of Communications and Transport. Edin Forto holds communications and transport at state level. Residents open the file in Sarajevo and must show the lična karta / osobna iskaznica."
+        },
+        {
+          "name": "Communications licence",
+          "description": "Communications licence is filed with Ministry of Communications and Transport. Edin Forto holds communications and transport at state level. Residents open the file in Sarajevo and must show the lična karta / osobna iskaznica."
+        },
+        {
+          "name": "Road corridor query",
+          "description": "Road corridor query is filed with Ministry of Communications and Transport. Edin Forto holds communications and transport at state level. Residents open the file in Sarajevo and must show the lična karta / osobna iskaznica."
+        }
+      ],
+      "commonIssues": [
+        "The lična karta / osobna iskaznica spelling does not match the Transport permit file, so Ministry of Communications and Transport sends the applicant back.",
+        "Communications licence slots in Sarajevo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Road corridor query was issued without the stamp Ministry of Communications and Transport requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lična karta / osobna iskaznica. Ministry of Communications and Transport will not open a Transport permit file from a phone photo alone.",
+        "Keep the stamped receipt for Communications licence with the lična karta / osobna iskaznica until Ministry of Communications and Transport marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Transport permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Transport permit",
+              "body": "Edin Forto holds communications and transport at state level. Residents open the file in Sarajevo and must show the lična karta / osobna iskaznica. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lična karta / osobna iskaznica to the form",
+              "body": "The name and number on the lična karta / osobna iskaznica must match the Transport permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Transport permit receipt before you leave Sarajevo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-human-rights-and-refugees",
+      "name": "Ministry of Human Rights and Refugees",
+      "description": "Sevlid Hurtić holds human rights and refugees, including returnee files that are still open from the war.",
+      "icon": "HandHeart",
+      "accent": "#9D174D",
+      "services": [
+        {
+          "name": "Returnee file",
+          "description": "Returnee file is filed with Ministry of Human Rights and Refugees. Sevlid Hurtić holds human rights and refugees, including returnee files that are still open from the war."
+        },
+        {
+          "name": "Human-rights complaint",
+          "description": "Human-rights complaint is filed with Ministry of Human Rights and Refugees. Sevlid Hurtić holds human rights and refugees, including returnee files that are still open from the war."
+        },
+        {
+          "name": "Refugee status note",
+          "description": "Refugee status note is filed with Ministry of Human Rights and Refugees. Sevlid Hurtić holds human rights and refugees, including returnee files that are still open from the war."
+        }
+      ],
+      "commonIssues": [
+        "The lična karta / osobna iskaznica spelling does not match the Returnee file file, so Ministry of Human Rights and Refugees sends the applicant back.",
+        "Human-rights complaint slots in Sarajevo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Refugee status note was issued without the stamp Ministry of Human Rights and Refugees requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lična karta / osobna iskaznica. Ministry of Human Rights and Refugees will not open a Returnee file file from a phone photo alone.",
+        "Keep the stamped receipt for Human-rights complaint with the lična karta / osobna iskaznica until Ministry of Human Rights and Refugees marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Returnee file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Returnee file",
+              "body": "Sevlid Hurtić holds human rights and refugees, including returnee files that are still open from the war. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lična karta / osobna iskaznica to the form",
+              "body": "The name and number on the lična karta / osobna iskaznica must match the Returnee file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Returnee file receipt before you leave Sarajevo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
